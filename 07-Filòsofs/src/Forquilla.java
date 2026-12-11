@@ -11,7 +11,7 @@ public class Forquilla {
     public int getNumero() {
         return numero;
     }
-
+y
     public void setNumero(int numero) {
         this.numero = numero;
     }
